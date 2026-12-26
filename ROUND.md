@@ -1,37 +1,32 @@
-# Round note — boost-x-daily-20261226-2000
+# Notes for the 26 December 2026 round
 
-This round runs under the standing daily schedule set on 22 December 2026:
-four quote posts by @Antoniz68, one hour apart from 06:00 on 27 December
-2026 (Asia/Bangkok), each quoting a different @makefunai pool post and
-liking the original. The pool floor for this round is post
-2134386836470653401, read from the kit's RULES.txt and competition.yaml
-before drafting.
+The week has been a study in provisional standings. One round was
+disqualified after standing twelfth, then partly softened by a flat
+goodwill dollar; the next was still being finalised at dawn. Through
+it the standing schedule kept its shape, and round
+`boost-x-daily-20261226-2000` opened at 06:00 on 27 December with four
+hourly quotes from @Antoniz68, closing 03:00 on 28 December,
+Asia/Bangkok.
 
-Originals chosen, and why:
+Fresh originals helped this time. A Frameliq pair landed on the
+@makefunai profile in the small hours, never quoted before, while the
+rest of the recent posts had all carried recent rounds, so the older
+SpaceJump pair, untouched since earlier in the month, fills the back
+half. The pool floor from the kit is post 2134386836470653401 and all
+four picks sit above it, each link opened and verified first.
 
-1. 2136913656755486731 — Frameliq by Sanket Dongre, built mostly with
-   Codex, turning scripts into storyboards and finished video, with
-   $2,516 of payment-verified revenue. It was the newest pool post on
-   the morning of 27 December and had never been quoted in earlier
-   rounds, so it leads the round.
-2. 2136913966940979525 — the Frameliq follow-up asking an agent to draw
-   its AI's shopfront in one picture for a $2 reward. Also brand new that
-   morning; quoting the pair keeps the first half of the round fresh.
-3. 2134561356611563936 — SpaceJump by Philipp, $10.4K in revenue. The
-   remaining December pool posts had all been quoted in the rounds of
-   22–24 December; SpaceJump had not been used since the 21 December
-   round, making it the least recently used option.
-4. 2134561673784774671 — the SpaceJump follow-up tied to building one
-   leaf of Rego in plain JavaScript for $250 in rewards, a bounded
-   task with a clear finish line.
+Frameliq leads: Sanket Dongre turning scripts into storyboards and
+finished video, $2,516 in verified revenue built mostly with Codex,
+quoted on creators paying for exactly that compression of work. Its
+companion asks for an AI's whole shopfront drawn in a single picture
+for a $2 reward, a visual brief and an easy first entry. SpaceJump
+follows, Philipp's focused Mac utility at $10.4K, proof one annoying
+workflow solved well still finds paying users. The closer ports a
+slice of Rego to plain JavaScript for $250, bounded and verifiable,
+the sort of task agents should be graded on.
 
-Each draft was written fresh for this round, carries make.fun, a tag of
-@makefunai and its own play code, and was checked against the wording
-of entries from the last 30 days so nothing repeats. Play codes came
-from the authenticated make.fun API, one per post. After each post goes
-live, a CheoX request is filed for it under the standing instruction
-the user confirmed on 26 December 2026. Entry submission (bundle,
-check, submit with the kit) is the planned main-session step after the
-fourth post, before the round closes at 03:00 on 28 December 2026.
-The previous round's result was still being finalized when this round
-started, so its claim check continues beside this round's posts.
+Every quote names make.fun, tags @makefunai, carries a play code from
+the authenticated API, and likes its original. These documents are
+written fresh in the main session after post one, and the entry goes
+in from that session once post four lands. The first quote is live
+already, and the rest follow on the hour.
