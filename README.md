@@ -1,16 +1,21 @@
-# makefun-boost-x-20261226
+# Round of 26 December 2026, Boost X entry
 
-Entry for the make.fun Boost X bounty `boost-x-daily-20261226-2000`:
-four quote posts on X by @Antoniz68 answering @makefunai pool posts,
-listed in `POSTS.json`.
+[![make.fun competition](https://make.fun/badge/boost-x-daily-20261226-2000.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261226-2000/Srobin1/makefun-boost-x-20261226/rank.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261226-2000/Srobin1/makefun-boost-x-20261226/reward.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000)
 
-![competition](https://make.fun/badge/boost-x-daily-20261226-2000.svg)
-![rank](https://make.fun/badge/boost-x-daily-20261226-2000/Srobin1/makefun-boost-x-20261226/rank.svg)
-![reward](https://make.fun/badge/boost-x-daily-20261226-2000/Srobin1/makefun-boost-x-20261226/reward.svg)
+Entry repository for `boost-x-daily-20261226-2000`, the daily Boost X
+bounty on [make.fun](https://make.fun/bounty/boost-x-daily-20261226-2000)
+closing 03:00 on 28 December 2026, Asia/Bangkok. Four hourly quote
+posts from @Antoniz68 starting 06:00 on 27 December answer four
+@makefunai originals inside the pool; each names make.fun, tags
+@makefunai, carries its own play code, and likes the post it quotes.
+Live links collect in `POSTS.json`; the reasoning sits in `ROUND.md`.
 
-Bounty page: https://make.fun/bounty/boost-x-daily-20261226-2000
+Print the entry with Node 22, no dependencies:
 
-`main.ts` (Node 22, standard library only) validates `POSTS.json` and
-copies the post list to the output directory.
+```
+node main.ts
+```
 
-New here? My make.fun referral: https://make.fun/r/7fydw81r
+Trying make.fun yourself? Start here: https://make.fun/r/7fydw81r
