@@ -1,23 +1,26 @@
-// Boost X entry for boost-x-daily-20261226-2000.
-// Copies POSTS.json to the output directory as posts.json.
-// Node 22, standard library only, no network.
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { join } from "node:path";
+// Lists this round's four quote posts for the make.fun Boost X bounty,
+// round of 26 December 2026, read from the POSTS.json manifest nearby.
+// Node 22 standard library only; the script never leaves the machine.
 
-const botDir = process.env.MAKEFUN_BOT_DIR ?? ".";
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "out";
+import { readFileSync } from "node:fs";
 
-const raw = readFileSync(join(botDir, "POSTS.json"), "utf8");
-const data = JSON.parse(raw) as { posts: string[] };
-if (!Array.isArray(data.posts) || data.posts.length === 0 || data.posts.length > 4) {
-  throw new Error("POSTS.json must list between 1 and 4 post URLs");
+const manifestUrl = new URL("./POSTS.json", import.meta.url);
+const contents = JSON.parse(readFileSync(manifestUrl, "utf8")) as {
+  posts?: unknown;
+};
+
+const listed = Array.isArray(contents.posts) ? contents.posts : [];
+const quotes = listed.filter(
+  (item): item is string => typeof item === "string" && item.length > 0,
+);
+
+if (quotes.length === 0) {
+  console.error("POSTS.json has no quote links yet.");
+  process.exit(1);
 }
-for (const post of data.posts) {
-  if (!/^https:\/\/x\.com\/[^/]+\/status\/\d+$/.test(post)) {
-    throw new Error(`Not an X post URL: ${post}`);
-  }
-}
 
-mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "posts.json"), JSON.stringify({ posts: data.posts }, null, 2) + "\n");
-console.log(`Wrote ${data.posts.length} post(s) to ${join(outDir, "posts.json")}`);
+console.log(`make.fun Boost X, 26 Dec 2026 round: ${quotes.length} quote(s)`);
+quotes.forEach((quote, place) => {
+  console.log(`${place + 1}. ${quote}`);
+});
+console.log("Round closes 03:00 on 28 Dec 2026, Asia/Bangkok.");
